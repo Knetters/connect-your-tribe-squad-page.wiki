@@ -4,4 +4,4 @@ De knoppen op de pagina van Tim zijn bijvoorbeeld een beetje saai en klein. Dit 
 
 Ik heb zelf ook issues ontvangen en die ga ik zeker verwerken. [Hier](https://github.com/knetters/connect-your-tribe-squad-page/issues) staan mijn issues. 
 
-Ik heb bijvoorbeeld wat dingen die ik anders moet doen met kleur en contrast. Ik ga dit veranderen omdat het wel belangrijk is dat ik de feedback serieus neem ondanks ik de kleur zo mooi vind. 
+Ik heb bijvoorbeeld wat dingen die ik anders moet doen met kleur en contrast. Ik ga dit veranderen omdat het wel belangrijk is dat ik de feedback serieus neem ondanks ik de kleur zo mooi vind.
