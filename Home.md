@@ -7,7 +7,7 @@ Eerst heb ik gekeken hoe ik alles wil gaan indelen. Je kan op verschillende onde
 # 📯 Ontwerpen
 ![IMG_5919](https://user-images.githubusercontent.com/60781257/219608929-96ae8ea2-a90d-4c0c-ba14-4ec279c6a4f3.jpeg)
 
-Ik heb zes ontwerpen gemaakt aan de hand van het idee met het filteren op huisdieren. 
+Ik heb zes ontwerpen gemaakt aan de hand van het idee met het filteren op huisdieren. Ik wilde dus graag de dierentuin maken maar ik ben toch voor ontwerp nummer  
 
 # 📯 Bouwen
 
