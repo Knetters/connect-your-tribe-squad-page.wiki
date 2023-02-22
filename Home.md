@@ -7,10 +7,14 @@ Eerst heb ik gekeken hoe ik alles wil gaan indelen. Je kan op verschillende onde
 # 📯 Ontwerpen
 ![IMG_5919](https://user-images.githubusercontent.com/60781257/219608929-96ae8ea2-a90d-4c0c-ba14-4ec279c6a4f3.jpeg)
 
-Ik heb zes ontwerpen gemaakt aan de hand van het idee met het filteren op huisdieren. Ik wilde dus graag de dierentuin maken maar ik ben toch voor ontwerp nummer  
+Ik heb zes ontwerpen gemaakt aan de hand van het idee met het filteren op huisdieren. Ik wilde dus graag de dierentuin maken maar ik ben toch voor ontwerp nummer vier gegaan.
 
 # 📯 Bouwen
+Voordat de uitleg gegeven was had ik al een for loop in mijn website. Dit was wel een complexere loop dan dat Justus ons had uitgelegd maar het werkte prima. 
 
+Ik heb mijn code aangepast op die van Justus en zelfs iets nieuws en misschien wel beter bedacht op het vangnet van de afbeelding. `<img class="card-img" src="<%= member.avatar %>" alt="Profiel foto van <%= member.name %>" onerror="this.onerror=null;this.src='/static/img/fallback-pf.png';">`
+
+Soms staat er wel een image url maar werkt deze niet. De regel hierboven kijkt naar de error in de plaats van de URL. Hierdoor verkom je een error op een foute URL.
 
 # 📯 Integreren
 
