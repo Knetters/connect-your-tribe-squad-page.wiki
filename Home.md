@@ -27,6 +27,7 @@ Dit is nog eens een valnet voor de mensen die geen GitHub naam ingevuld hebben.
 ```
 
 # 📯 Integreren
-
+Omdat mijn website met node.js gemaakt is kan GitHub pages niet de website correct inladen. Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
 
 # 📯 Testen
+Ik heb een animatie gemaakt voor de kaartjes die inladen. Dit heb ik gedaan met GSAP. Ik heb veel getest want ik wilde wel dat de kaartjes achter elkaar ingeladen werden. Uiteindelijk is dit gelukt. Natuurlijk heb ik het ook op meerdere schermen getest.
