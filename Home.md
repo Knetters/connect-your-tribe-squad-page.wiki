@@ -16,6 +16,16 @@ Ik heb mijn code aangepast op die van Justus en zelfs iets nieuws en misschien w
 
 Soms staat er wel een image url maar werkt deze niet. De regel hierboven kijkt naar de error in de plaats van de URL. Hierdoor verkom je een error op een foute URL.
 
+Dit is nog eens een valnet voor de mensen die geen GitHub naam ingevuld hebben. 
+
+```
+<% if(member.gitHubHandle) { %>
+   <p class="card-github"><%= member.gitHubHandle %></p>
+<% } else { %>
+   <p>Niet ingevuld</p>
+<% } %>
+```
+
 # 📯 Integreren
 
 
