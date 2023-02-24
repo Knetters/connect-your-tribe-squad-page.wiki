@@ -11,6 +11,10 @@ In de laatste week zijn we met het groepje bij elkaar gekomen om te gaan kijken 
 
 Ik heb zes ontwerpen gemaakt aan de hand van het idee met het filteren op huisdieren. Ik wilde dus graag de dierentuin maken maar ik ben toch voor ontwerp nummer vier gegaan.
 
+Anouk heeft later nog een duidelijke schets gemaakt over de gezamenlijke squad page:
+
+![IMG_5968](https://user-images.githubusercontent.com/60781257/221156225-3785c7e6-ab9c-4be0-bbc4-092aa35e8be3.jpeg)
+
 # 📯 Bouwen
 Voordat de uitleg gegeven was had ik al een for loop in mijn website. Dit was wel een complexere loop dan dat Justus ons had uitgelegd maar het werkte prima. 
 
