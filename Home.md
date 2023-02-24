@@ -2,7 +2,9 @@
 Met node.js heb ik een squad page gemaakt doormiddel van de whois API. Alle members uit alle squads van leerjaar 1 worden verzameld en ingedeeld op de website.
 
 # 📯 Analyseren
-Eerst heb ik gekeken hoe ik alles wil gaan indelen. Je kan op verschillende onderdelen filteren dus daar moet je ook je ontwerp op maken. Ik heb verzonnen dat je op lievelingsdier kan filteren doormiddel van een kaart die er uit ziet al een dierentuin. Dit heb ik uiteindelijk laten vallen omdat huisdier niet iets is wat in de API voor komt. 
+Eerst heb ik gekeken hoe ik alles wil gaan indelen. Je kan op verschillende onderdelen filteren dus daar moet je ook je ontwerp op maken. Ik heb verzonnen dat je op lievelingsdier kan filteren doormiddel van een kaart die er uit ziet al een dierentuin. Dit heb ik uiteindelijk laten vallen omdat huisdier niet iets is wat in de API voor komt.
+
+In de laatste week zijn we met het groepje bij elkaar gekomen om te gaan kijken welke squad page geschikt is om er op door te werken en wat er allemaal nog bij moet komen te staan om het project goed af te ronden.
 
 # 📯 Ontwerpen
 ![IMG_5919](https://user-images.githubusercontent.com/60781257/219608929-96ae8ea2-a90d-4c0c-ba14-4ec279c6a4f3.jpeg)
@@ -25,6 +27,8 @@ Dit is nog eens een valnet voor de mensen die geen GitHub naam ingevuld hebben.
    <p>Niet ingevuld</p>
 <% } %>
 ```
+
+In de laatste week hebben we issues aangepakt. De achtergrond kleur en de comments aanmaken waren hier onderdelen van. Dit hebben we allemaal in anderhalve dag gedaan.
 
 # 📯 Integreren
 Omdat mijn website met node.js gemaakt is kan GitHub pages niet de website correct inladen. Doormiddel van [Cyclic](https://app.cyclic.sh/#/ ) wordt `npm start` in de serveromgeving uitgevoerd en kan je de website bekijken!
